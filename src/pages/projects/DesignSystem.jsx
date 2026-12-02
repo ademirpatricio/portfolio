@@ -1,6 +1,5 @@
 /* == imports gerais ========================================== */
 import { useTranslation } from 'react-i18next'
-import usePageTitle from '../../hooks/usePageTitle'
 
 /* == componentes utilizados ================================== */
 import CaseHero           from '../../components/case-study/CaseHero'
@@ -69,7 +68,6 @@ const gallery = [
 
 export default function DesignSystem() {
   const { t } = useTranslation('case-design-system')
-  usePageTitle(project.title)
 
   const frames = frameImages.map((src, i) => ({
     src,

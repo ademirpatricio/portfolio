@@ -1,0 +1,46 @@
+{
+  "site": {
+    "name": "Ademir Patrício",
+    "imageAlt": "Ademir Patrício, Product Designer",
+    "jobTitle": "Product Designer",
+    "ldDescription": "Product Designer com 15+ anos de experiência em UX, Design Systems e desenvolvimento front-end."
+  },
+  "notFound": {
+    "title": "Página não encontrada | Ademir Patrício",
+    "description": "Esta página não existe."
+  },
+  "pages": {
+    "/": {
+      "title": "Ademir Patrício | Product Designer · UX · Design Systems",
+      "description": "Product Designer com 15+ anos de experiência em UX, Design Systems e desenvolvimento front-end. Do problema real à solução que vale a pena existir. Disponível para trabalho remoto."
+    },
+    "/quem-sou": {
+      "title": "Quem sou | Ademir Patrício",
+      "description": "Designer e desenvolvedor front-end de Recife. Conheça minha trajetória, meus valores e a experiência que levo para cada produto digital."
+    },
+    "/o-que-faco": {
+      "title": "O que faço | Ademir Patrício",
+      "description": "Product Design, UX/UI, Design Systems e front-end com React. Veja como transformo um problema real em um produto digital que funciona."
+    },
+    "/projetos": {
+      "title": "Projetos | Ademir Patrício",
+      "description": "Projetos reais de produto digital, design system e front-end. Do problema ao deploy."
+    },
+    "/projetos/thayna-aguiar": {
+      "title": "Case Thayná Aguiar | Ademir Patrício",
+      "description": "Portfólio pessoal construído em React, do wireframe ao ar em uma semana. Veja as decisões de design e de código."
+    },
+    "/projetos/proposta-rapida": {
+      "title": "Case Proposta Rápida | Ademir Patrício",
+      "description": "Gerador de propostas comerciais para freelancers e agências. Do problema ao deploy, em design e código."
+    },
+    "/projetos/mowcar": {
+      "title": "Case Mowcar | Ademir Patrício",
+      "description": "Estudo de caso de UX/UI para um aplicativo de gerenciamento de aluguel de veículos."
+    },
+    "/projetos/design-system": {
+      "title": "Case Design System | Ademir Patrício",
+      "description": "Como criei um design system do Figma ao código, com tokens em duas camadas e documentação por componente."
+    }
+  }
+}

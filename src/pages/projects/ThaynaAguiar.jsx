@@ -1,6 +1,5 @@
 // ── geral ───────────────────────────────────────
 import { useTranslation, Trans } from 'react-i18next'
-import usePageTitle from '../../hooks/usePageTitle'
 
 // ── blocos ──────────────────────────────────────
 import CaseHero from '../../components/case-study/CaseHero'
@@ -67,7 +66,6 @@ const gallery = [
 
 export default function ThaynaAguiar() {
   const { t } = useTranslation('case-thayna-aguiar')
-  usePageTitle(project.title)
 
   const goals = t('goals.items', { returnObjects: true })
   const delivered = t('delivered.items', { returnObjects: true })

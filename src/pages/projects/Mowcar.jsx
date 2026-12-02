@@ -1,6 +1,5 @@
 
 import { useTranslation } from 'react-i18next'
-import usePageTitle from '../../hooks/usePageTitle'
 
 import { DiPhotoshop, DiIllustrator } from "react-icons/di";
 import { FiFigma } from "react-icons/fi";
@@ -56,7 +55,6 @@ const galleryImages = [galery1, galery2, galery3, galery4, galery5, galery6, gal
 
 export default function Mowcar() {
   const { t } = useTranslation('case-mowcar')
-  usePageTitle(project.title)
 
   const gallery = galleryImages.map((src, i) => ({
     src,

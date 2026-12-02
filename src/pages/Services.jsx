@@ -7,11 +7,12 @@ import { useTranslation, Trans } from 'react-i18next'
 
 import Container from '../components/layout/Container'
 import Fade from '../components/ui/Fade'
+import ParallaxBg from '../components/ui/ParallaxBg'
 import FadeIn from '../components/ui/FadeIn'
 import CasePdf from '../components/case-study/CasePdf'
 import Cta from '../components/layout/Cta'
-import usePageTitle from '../hooks/usePageTitle'
 
+import imgHeroBg from '../assets/images/services-hero-bg.jpg'
 import imgGithub from '../assets/images/services-github.jpg'
 import { cardVariants, createContainerVariants, fadeUp } from '../utils/motion'
 
@@ -99,17 +100,16 @@ const tools = [
 
 function Services() {
   const { t } = useTranslation('services')
-  usePageTitle(t('meta.title'))
 
   return (
     <main>
 
       {/* ─── HERO ─────────────────────────────────────────────── */}
       <section className="relative overflow-hidden text-left
-      bg-midnight-deep pb-20 pt-40
-      bg-[url('./assets/images/services-hero-bg.jpg')]
-      bg-cover bg-top-center bg-no-repeat">
-      
+      bg-midnight-deep pb-40 pt-40">
+
+        <ParallaxBg src={imgHeroBg} className="object-cover object-top" />
+
         <Container className="relative z-10">
 
           <motion.div {...fadeUp(0.1)} 
@@ -122,7 +122,7 @@ function Services() {
           className="mb-6 max-w-auto 
           text-h1 font-bold text-white">
             {t('hero.titleLine1')}<br />
-            <span className="text-cosmic-blue"> {t('hero.titleLine2')}</span>
+            <span className="text-stellar-white"> {t('hero.titleLine2')}</span>
           </motion.h1>
 
           <motion.h4 {...fadeUp(0.4)} className="text-h4 font-medium mb-3 

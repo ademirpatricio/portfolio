@@ -6,7 +6,6 @@ import Cta from '../components/layout/Cta'
 import FadeIn from '../components/ui/FadeIn'
 import Title from '../components/ui/Title'
 import ProjectCard from '../components/ui/ProjectCard'
-import usePageTitle from '../hooks/usePageTitle'
 
 import { useProjects } from '../hooks/useProjects'
 import { useLocalizedPath } from '../hooks/useLang'
@@ -14,7 +13,6 @@ import { cardVariants, containerVariants } from '../utils/motion'
 
 function Projects() {
   const { t } = useTranslation('projects')
-  usePageTitle(t('page.title'))
   const projects = useProjects()
   const lp = useLocalizedPath()
 

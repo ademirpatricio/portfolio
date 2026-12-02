@@ -1,5 +1,4 @@
 import { useTranslation } from 'react-i18next'
-import usePageTitle from '../../hooks/usePageTitle'
 import { LuClock, LuFileWarning, LuTrendingDown } from 'react-icons/lu'
 
 import CaseHero           from '../../components/case-study/CaseHero'
@@ -54,7 +53,6 @@ const screenImages = [screen2, screen3, screen4]
 
 export default function PropostaRapida() {
   const { t } = useTranslation('case-proposta-rapida')
-  usePageTitle(project.title)
 
   const gallery = galleryImages.map((src, i) => ({
     src,

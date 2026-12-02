@@ -1,0 +1,46 @@
+{
+  "site": {
+    "name": "Ademir Patrício",
+    "imageAlt": "Ademir Patrício, Product Designer",
+    "jobTitle": "Product Designer",
+    "ldDescription": "Product Designer with 15+ years of experience in UX, Design Systems and front-end development."
+  },
+  "notFound": {
+    "title": "Page not found | Ademir Patrício",
+    "description": "This page does not exist."
+  },
+  "pages": {
+    "/": {
+      "title": "Ademir Patrício | Product Designer · UX · Design Systems",
+      "description": "Product Designer with 15+ years of experience in UX, Design Systems and front-end development. From real problems to solutions worth building. Available for remote work."
+    },
+    "/quem-sou": {
+      "title": "About | Ademir Patrício",
+      "description": "Designer and front-end developer based in Recife, Brazil. My background, my values and the experience I bring to every digital product."
+    },
+    "/o-que-faco": {
+      "title": "What I do | Ademir Patrício",
+      "description": "Product Design, UX/UI, Design Systems and front-end with React. See how I turn a real problem into a digital product that works."
+    },
+    "/projetos": {
+      "title": "Projects | Ademir Patrício",
+      "description": "Real digital product, design system and front-end projects. From problem to deploy."
+    },
+    "/projetos/thayna-aguiar": {
+      "title": "Thayná Aguiar case study | Ademir Patrício",
+      "description": "A personal portfolio built in React, from wireframe to live in one week. See the design and code decisions."
+    },
+    "/projetos/proposta-rapida": {
+      "title": "Proposta Rápida case study | Ademir Patrício",
+      "description": "A business proposal generator for freelancers and agencies. From problem to deploy, in design and code."
+    },
+    "/projetos/mowcar": {
+      "title": "Mowcar case study | Ademir Patrício",
+      "description": "A UX/UI case study for an app that manages vehicle rentals."
+    },
+    "/projetos/design-system": {
+      "title": "Design System case study | Ademir Patrício",
+      "description": "How I built a design system from Figma to code, with two-layer tokens and per-component documentation."
+    }
+  }
+}
