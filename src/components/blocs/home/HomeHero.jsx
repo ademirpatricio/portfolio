@@ -1,11 +1,13 @@
 import { useState, useEffect } from 'react'
 import { motion } from 'framer-motion'
 import { useTranslation, Trans } from 'react-i18next'
+import { GiCoffeeCup } from 'react-icons/gi'
 
 {/* Componentens */}
 import Button from '../../ui/Button'
 import Fade from '../../ui/Fade'
 import Container from '../../layout/Container'
+import IconeText from '../../ui/IconeText'
 
 {/* Imagens */}
 import heroBg from '../../../assets/images/hero-bg.jpg'
@@ -15,6 +17,7 @@ import useWhatsappLink from '../../../hooks/useWhatsappLink'
 
 function HomeHero() {
   const { t } = useTranslation('home')
+  const { t: tc } = useTranslation('common')
   const whatsappLink = useWhatsappLink()
 
   {/* Efeito de scroll na imagem do Hero*/}
@@ -96,6 +99,18 @@ function HomeHero() {
           href={whatsappLink}>
             {t('hero.talk')}
           </Button>
+        </motion.div>
+
+        <motion.div {...fadeUp(0.7)}
+        className="mt-8 flex justify-center md:justify-start">
+          <IconeText
+            icon={GiCoffeeCup}
+            iconClassName="text-orbit-cyan"
+            title={tc('cta.availabilityTitle')}
+            label={tc('cta.availabilityLabel')}
+            link={whatsappLink}
+            target="_blank"
+          />
         </motion.div>
 
       </Container>

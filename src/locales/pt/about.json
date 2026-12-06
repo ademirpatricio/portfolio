@@ -61,7 +61,7 @@
     "title": "O caminho até aqui.",
     "items": {
       "goexplosion": {
-        "period": "2021 – hoje",
+        "period": "2021 – 2026",
         "company": "GoExplosion",
         "role": "Product Designer & Front-End Developer",
         "description": "Design de produto, sistemas internos e páginas de conversão para plataforma de infoprodutos. Ponte entre design e engenharia."
@@ -95,6 +95,31 @@
         "company": "Início de carreira",
         "role": "Web & Graphic Designer",
         "description": "Naips Technology, Icorp, Trupe, Faculdade Nassau. Design web, gráfico e interfaces."
+      }
+    }
+  },
+  "education": {
+    "eyebrow": "Formação",
+    "title": "Onde aprendi e continuo aprendendo.",
+    "certificate": "Ver certificado",
+    "items": {
+      "uninassau": {
+        "period": "2006 – 2010",
+        "school": "UNINASSAU",
+        "title": "Comunicação Social, Publicidade e Propaganda",
+        "description": "Graduação."
+      },
+      "cesar": {
+        "period": "2024",
+        "school": "CESAR School",
+        "title": "Gestão de Produtos Digitais",
+        "description": "Curso de 48 horas, de 03 de setembro a 24 de outubro de 2024."
+      },
+      "tera": {
+        "period": "2026",
+        "school": "Tera",
+        "title": "Claude para Product Managers (2ª edição)",
+        "description": "Imersão de 4 horas, com testes e desafios práticos. Concluída em 16 de julho de 2026."
       }
     }
   }

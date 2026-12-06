@@ -83,7 +83,7 @@ function Nav() {
           </Link>
 
           {/* Menu Desktop */}
-          <ul className="hidden items-center gap-10 md:flex">
+          <ul className="hidden items-center gap-7 md:flex">
             <NavLink href="/quem-sou">
               {t('nav.about')}
             </NavLink>
@@ -94,6 +94,10 @@ function Nav() {
 
             <NavLink href="/projetos">
               {t('nav.projects')}
+            </NavLink>
+
+            <NavLink href="/produtos">
+              {t('nav.products')}
             </NavLink>
 
             <NavLink href={whatsappLink} variant="cta">
@@ -192,7 +196,7 @@ function Nav() {
               flex
               flex-col
               items-end
-              gap-8
+              gap-6
 
               px-8
               pt-10
@@ -225,6 +229,13 @@ function Nav() {
               onClick={closeMenu}
             >
               {t('nav.projects')}
+            </NavLink>
+
+            <NavLink
+              href="/produtos"
+              onClick={closeMenu}
+            >
+              {t('nav.products')}
             </NavLink>
 
             <NavLink

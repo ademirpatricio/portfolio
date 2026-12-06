@@ -11,7 +11,8 @@ function NavLink({
 
   const variants = {
     default: `
-      text-body
+      text-[15px]
+      leading-[1.5]
       font-medium
       text-white
       transition
@@ -20,10 +21,11 @@ function NavLink({
     `,
 
     cta: `
+      text-[14px]
       rounded-btn
       bg-cosmic-blue
-      px-5.5
-      py-2.5
+      px-5
+      py-2
       font-bold
       text-white
       transition

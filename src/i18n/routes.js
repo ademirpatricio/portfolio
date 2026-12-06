@@ -8,6 +8,7 @@ export const routes = [
   { pt: '/',                          en: '/en' },
   { pt: '/quem-sou',                  en: '/en/about' },
   { pt: '/o-que-faco',                en: '/en/services' },
+  { pt: '/produtos',                  en: '/en/products' },
   { pt: '/projetos',                  en: '/en/projects' },
   { pt: '/projetos/thayna-aguiar',    en: '/en/projects/thayna-aguiar' },
   { pt: '/projetos/proposta-rapida',  en: '/en/projects/proposta-rapida' },

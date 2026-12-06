@@ -3,7 +3,7 @@
     "name": "Ademir Patrício",
     "imageAlt": "Ademir Patrício, Product Designer",
     "jobTitle": "Product Designer",
-    "ldDescription": "Product Designer com 15+ anos de experiência em UX, Design Systems e desenvolvimento front-end."
+    "ldDescription": "Product Designer com 10+ anos de experiência em UX, Design Systems e desenvolvimento front-end."
   },
   "notFound": {
     "title": "Página não encontrada | Ademir Patrício",
@@ -12,7 +12,7 @@
   "pages": {
     "/": {
       "title": "Ademir Patrício | Product Designer · UX · Design Systems",
-      "description": "Product Designer com 15+ anos de experiência em UX, Design Systems e desenvolvimento front-end. Do problema real à solução que vale a pena existir. Disponível para trabalho remoto."
+      "description": "Product Designer com 10+ anos de experiência em UX, Design Systems e desenvolvimento front-end. Do problema real à solução que vale a pena existir. Disponível para trabalho remoto."
     },
     "/quem-sou": {
       "title": "Quem sou | Ademir Patrício",
@@ -21,6 +21,10 @@
     "/o-que-faco": {
       "title": "O que faço | Ademir Patrício",
       "description": "Product Design, UX/UI, Design Systems e front-end com React. Veja como transformo um problema real em um produto digital que funciona."
+    },
+    "/produtos": {
+      "title": "Produtos | Ademir Patrício",
+      "description": "Grana e Proposta Rápida: produtos digitais que desenho e construo, do problema ao deploy."
     },
     "/projetos": {
       "title": "Projetos | Ademir Patrício",

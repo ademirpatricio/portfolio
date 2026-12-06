@@ -4,6 +4,7 @@
     "about": "QUEM SOU",
     "aboutMobile": "SOBRE",
     "services": "O QUE FAÇO",
+    "products": "PRODUTOS",
     "projects": "PROJETOS",
     "talk": "FALA COMIGO ⇢",
     "openMenu": "Abrir menu",
@@ -26,7 +27,7 @@
     "description": "Se você tem um projeto, uma vaga ou uma ideia no papel, fala comigo. A gente descobre juntos para qual direção isso precisa ir.",
     "button": "Falar comigo ⇢",
     "availabilityTitle": "Freelance / Disponibilidade:",
-    "availabilityLabel": "Aberto à oportunidades"
+    "availabilityLabel": "Aberto a oportunidades"
   },
   "cookie": {
     "text": "Este site usa cookies para analisar o tráfego e entender melhor quem o visita. Ao aceitar, você consente com ferramentas como Google Analytics e LinkedIn Insight Tag.",

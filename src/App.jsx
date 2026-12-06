@@ -13,6 +13,7 @@ import { routes } from './i18n/routes'
 import Home from './pages/Home'
 import About from './pages/About'
 import Services from './pages/Services'
+import Products from './pages/Products'
 import Projects from './pages/Projects'
 import NotFound from './pages/NotFound'
 
@@ -27,6 +28,7 @@ const pages = {
   '/': Home,
   '/quem-sou': About,
   '/o-que-faco': Services,
+  '/produtos': Products,
   '/projetos': Projects,
   '/projetos/thayna-aguiar': ThaynaAguiar,
   '/projetos/proposta-rapida': PropostaRapida,
