@@ -19,7 +19,9 @@ function CaseContexto({
   title, 
   children, 
   image, 
-  imageAlt = '' }) 
+  imageAlt = '',
+  centered = false,
+  wide = false }) 
   {
   const { t } = useTranslation('cases')
   const label = eyebrow ?? t('context.eyebrow')
@@ -56,8 +58,8 @@ function CaseContexto({
   }
 
   return (
-    <section className="px-12 max-w-container mx-auto py-16">
-      <div className="max-w-3xl">
+    <section className={`${wide ? 'px-6 md:px-12' : 'px-12'} max-w-container mx-auto py-16`}>
+      <div className={centered ? 'max-w-4xl mx-auto text-center' : wide ? '' : 'max-w-3xl'}>
         <p className="text-label font-medium uppercase tracking-widest text-orbit-cyan mb-4">
           {label}
         </p>

@@ -17,6 +17,7 @@ import Products from './pages/Products'
 import Projects from './pages/Projects'
 import NotFound from './pages/NotFound'
 
+import Grana from './pages/products/Grana'
 import ThaynaAguiar from './pages/projects/ThaynaAguiar'
 import PropostaRapida from './pages/projects/PropostaRapida'
 import Mowcar from './pages/projects/Mowcar'
@@ -29,6 +30,7 @@ const pages = {
   '/quem-sou': About,
   '/o-que-faco': Services,
   '/produtos': Products,
+  '/produtos/grana': Grana,
   '/projetos': Projects,
   '/projetos/thayna-aguiar': ThaynaAguiar,
   '/projetos/proposta-rapida': PropostaRapida,

@@ -1,3 +1,4 @@
+import { LuArrowRight } from 'react-icons/lu'
 import { useState, useEffect } from 'react'
 import { Link, useLocation } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
@@ -8,8 +9,9 @@ import NavLink from './NavLink'
 import LanguageSwitcher from './LanguageSwitcher'
 import { useLocalizedPath } from '../../hooks/useLang'
 import useWhatsappLink from '../../hooks/useWhatsappLink'
-import { toPtPath } from '../../i18n/routes'
+import { toPtPath, isLightPage } from '../../i18n/routes'
 import logo from '../../assets/images/logo.svg'
+import logoDark from '../../assets/images/logo-dark.svg'
 
 function Nav() {
   const { t } = useTranslation('common')
@@ -39,6 +41,7 @@ function Nav() {
   }
 
   const { pathname } = useLocation()
+  const light = isLightPage(pathname) // páginas de produto: fundo claro, menu escuro
 
   const handleLogoClick = (e) => {
     if (toPtPath(pathname) === '/') {
@@ -53,18 +56,29 @@ function Nav() {
         className={`
           fixed inset-x-0 top-0 z-800
           py-5 md:pt-8 pb-8
+          ${light
+            // Páginas claras: mesma altura das outras páginas, fundo igual ao da página.
+            // Linha e sombra só aparecem ao rolar.
+            ? `theme-light bg-[#f7f6f2] border-b transition-[box-shadow,border-color] duration-300 ${
+                isScrolled
+                  ? 'border-[#e5e5e8] shadow-[0_2px_8px_rgba(0,0,0,0.08)]'
+                  : 'border-transparent shadow-none'
+              }`
+            : ''}
         `}
       >
-        {/* Fundo ao scroll: degradê escuro (topo) para transparente (base) */}
-        <div
-          aria-hidden="true"
-          className={`
-            pointer-events-none absolute inset-0 -z-10
-            bg-linear-to-b from-midnight-deep via-midnight-deep/40 to-transparent
-            transition-opacity duration-300
-            ${isScrolled ? 'opacity-100' : 'opacity-0'}
-          `}
-        />
+        {/* Fundo ao scroll: degradê escuro (topo) para transparente (base). Não existe nas páginas claras */}
+        {!light && (
+          <div
+            aria-hidden="true"
+            className={`
+              pointer-events-none absolute inset-0 -z-10
+              bg-linear-to-b from-midnight-deep via-midnight-deep/40 to-transparent
+              transition-opacity duration-300
+              ${isScrolled ? 'opacity-100' : 'opacity-0'}
+            `}
+          />
+        )}
 
         <Container>
           <div className="flex items-center justify-between">
@@ -76,7 +90,7 @@ function Nav() {
             className="text-body font-semibold"
           >
             <img
-              src={logo}
+              src={light ? logoDark : logo}
               alt="Ademir Patrício"
               className="h-10 w-auto md:h-12"
             />
@@ -102,6 +116,7 @@ function Nav() {
 
             <NavLink href={whatsappLink} variant="cta">
               {t('nav.talk')}
+              <LuArrowRight aria-hidden="true" />
             </NavLink>
 
             <li>
@@ -244,6 +259,7 @@ function Nav() {
               onClick={closeMenu}
             >
               {t('nav.talk')}
+              <LuArrowRight aria-hidden="true" />
             </NavLink>
 
             <li>

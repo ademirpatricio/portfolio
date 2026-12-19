@@ -9,12 +9,19 @@ export const routes = [
   { pt: '/quem-sou',                  en: '/en/about' },
   { pt: '/o-que-faco',                en: '/en/services' },
   { pt: '/produtos',                  en: '/en/products' },
+  { pt: '/produtos/grana',            en: '/en/products/grana' },
   { pt: '/projetos',                  en: '/en/projects' },
   { pt: '/projetos/thayna-aguiar',    en: '/en/projects/thayna-aguiar' },
   { pt: '/projetos/proposta-rapida',  en: '/en/projects/proposta-rapida' },
   { pt: '/projetos/mowcar',           en: '/en/projects/mowcar' },
   { pt: '/projetos/design-system',    en: '/en/projects/design-system' },
 ]
+
+// Páginas com fundo claro e texto escuro (tema "theme-light", ver src/index.css).
+// Use o caminho em português. O menu e a página leem esta lista.
+const lightPages = ['/produtos/grana']
+
+export const isLightPage = (pathname) => lightPages.includes(toPtPath(pathname))
 
 const isExternal = (path) => /^(https?:|mailto:|tel:|#)/.test(path)
 

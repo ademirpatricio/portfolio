@@ -1,0 +1,129 @@
+{
+  "hero": {
+    "title": "Grana: para quem acha que organizar o dinheiro é complicado demais",
+    "subtitle": "Projetei e construí o Grana, um controle financeiro para quem nunca conseguiu se organizar porque achava difícil. Funciona no navegador e no celular. Está em beta e é gratuito durante o beta.",
+    "imageAlt": "Celular com o dashboard do Grana e o Cofre ao lado"
+  },
+  "meta": {
+    "role": "Produto, design e front-end",
+    "type": "Produto digital",
+    "year": "2026 (beta desde 01/12)",
+    "tags": ["Produto digital", "Finanças pessoais", "Beta"]
+  },
+  "pain": {
+    "eyebrow": "01 · A dor",
+    "title": "O dinheiro some e ninguém sabe para onde",
+    "p1": "Muita gente não organiza o dinheiro porque acha que isso é coisa de especialista. Planilha cansa. Termo difícil afasta. O fim do mês chega igual: o dinheiro sumiu e ninguém sabe para onde.",
+    "quote": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+    "quoteAuthor": "Lorem ipsum, pessoa que usa o Grana"
+  },
+  "audience": {
+    "eyebrow": "02 · Para quem",
+    "title": "Quem nunca se achou bom com dinheiro",
+    "p1": "Pessoas que nunca se acharam boas com dinheiro. Elas não querem investir nem montar um planejamento. Querem uma coisa só: entender para onde a grana foi.",
+    "p2": "Gente que recebe um salário e termina o mês sem saber onde gastou. Autônomos e pequenos empreendedores que misturam o que entra e o que sai.",
+    "personasTitle": "Duas pessoas que guiaram as decisões",
+    "personasNote": "Os nomes são fictícios. Os perfis são hipóteses que continuo validando com quem usa.",
+    "personas": [
+      {
+        "name": "Bia",
+        "quote": "Para onde foi minha grana?",
+        "text": "Recebe, paga as contas e chega ao fim do mês sem saber o que aconteceu. Já tentou controlar e largou. Sente um pouco de medo e vergonha de olhar os números. Quer ver o mês com clareza, sem aprender nenhum conceito."
+      },
+      {
+        "name": "Nando",
+        "quote": "Quero manter o ritmo",
+        "text": "Já começou a se organizar e não quer parar. Valoriza constância e passos pequenos. Quer sentir que evolui de mês em mês. Hoje o Grana mostra o mês dele. Comparar com o mês anterior é um dos próximos passos."
+      }
+    ]
+  },
+  "heard": {
+    "eyebrow": "03 · O que ouvi",
+    "title": "Conversas com quem se encaixa nesse perfil",
+    "intro": "Conversei com pessoas desse perfil antes e durante a construção.",
+    "items": [
+      { "title": "Dor 1", "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit." },
+      { "title": "Dor 2", "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit." },
+      { "title": "Dor 3", "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit." }
+    ]
+  },
+  "opportunity": {
+    "eyebrow": "04 · A oportunidade",
+    "title": "Mais simples que a desculpa",
+    "intro": "Se a barreira é achar complicado, o produto precisa ser mais simples que a desculpa. Fiquei com três ideias.",
+    "items": [
+      { "title": "Anotar rápido", "text": "Registrar leva segundos" },
+      { "title": "Um lugar só", "text": "O mês inteiro numa tela" },
+      { "title": "Falar como gente", "text": "Sem jargão, com humor leve" }
+    ]
+  },
+  "outside": {
+    "eyebrow": "05 · O que ficou de fora",
+    "title": "Menos recursos, de propósito",
+    "p1": "De propósito, deixei de fora tudo o que é mais complexo. Quem trava por achar complicado não precisa de mais recursos. Precisa de menos.",
+    "p2": "Criei uma regra para o projeto: nada entra sem validar antes.",
+    "chips": ["Conexão com banco", "Inteligência artificial", "Investimentos", "App nativo"]
+  },
+  "decisions": {
+    "eyebrow": "06 · Três decisões",
+    "title": "O que decidi e por quê",
+    "items": [
+      {
+        "title": "1. Anotar em quatro campos",
+        "text": "Registrar um gasto precisa ser mais rápido que esquecer dele. Por isso o formulário tem valor, categoria, data e descrição. Só isso. Receita e despesa trocam na mesma janela, cada uma com a sua cor, para ninguém anotar uma coisa pela outra.",
+        "imageAlt": "Janela Nova transação no celular",
+        "caption": "Celular: janela Nova transação"
+      },
+      {
+        "title": "2. O Raio-x do mês responde uma pergunta",
+        "text": "Relatório com nome de relatório ninguém abre. A tela se chama Raio-x do mês e começa com a pergunta que importa: onde foi parar a sua grana este mês. Um gráfico, as categorias em ordem e, em cada uma, as transações que a formam.",
+        "imageAlt": "Tela Raio-x do mês",
+        "caption": "Raio-x do mês"
+      },
+      {
+        "title": "3. Linguagem de gente",
+        "text": "Finanças parecem sérias demais. Então o Grana fala como uma pessoa. \"Entenda sua grana sem susto\" na porta de entrada. O Cofre, um porquinho de óculos, como guia. Telas vazias e mensagens de erro com tom de conversa. Até as ações de risco seguem essa linha: para zerar as transações ou excluir a conta, a pessoa digita uma palavra, ZERAR ou EXCLUIR, em vez de levar um susto.",
+        "imageAlt": "Estado vazio e confirmação ZERAR",
+        "caption": "Estado vazio e confirmação ZERAR"
+      }
+    ]
+  },
+  "usage": {
+    "eyebrow": "07 · O que aconteceu quando as pessoas usaram",
+    "title": "Ela viu para onde ia o dinheiro",
+    "quote": "Minha esposa começou a usar o Grana. Em duas semanas, ela me disse que não sabia como gastava tanto dinheiro com besteira.",
+    "quoteNote": "Com a permissão da Thayná",
+    "number": "00",
+    "numberLabel": "pessoas organizam o mês",
+    "requestTitle": "1º pedido real",
+    "requestText": "Despesas parceladas, já na fila",
+    "note": "Ainda não sei quantas pessoas voltam no mês seguinte. Medir isso é o próximo passo."
+  },
+  "next": {
+    "eyebrow": "08 · O que vem agora",
+    "title": "Anotar ainda mais fácil",
+    "intro": "Depois, a abertura ao público. Mais à frente, um assistente dentro do app para ajudar cada pessoa a entender os próprios gastos.",
+    "steps": [
+      { "when": "Agora", "text": "Despesas parceladas" },
+      { "when": "Depois", "text": "Anotar por voz" },
+      { "when": "Depois", "text": "Sincronizar com o WhatsApp" },
+      { "when": "Mais à frente", "text": "Assistente dentro do app" }
+    ]
+  },
+  "inside": {
+    "eyebrow": "09 · Veja por dentro",
+    "title": "Os bastidores do Grana",
+    "items": [
+      { "title": "Figma", "text": "Telas, componentes e fluxos" },
+      { "title": "GitHub", "text": "Como foi construído" },
+      { "title": "Instagram", "text": "@grana.malabares" },
+      { "title": "Behance", "text": "O case em formato de vitrine" }
+    ]
+  },
+  "cta": {
+    "eyebrow": "Vamos fazer o seu projeto?",
+    "title": "Quer um produto assim para o seu negócio?",
+    "description": "Ou abra o Grana e teste.",
+    "label": "Abrir o Grana"
+  }
+}

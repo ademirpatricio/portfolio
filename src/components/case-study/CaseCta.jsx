@@ -17,6 +17,7 @@ function CaseCta({
   href,
   target = '_blank',
   bgImage,
+  className = '',
 }) {
   const { t } = useTranslation('cases')
   const eyebrowText = eyebrow === undefined ? t('cta.eyebrow') : eyebrow
@@ -24,7 +25,7 @@ function CaseCta({
   return (
     <section className="px-12 max-w-container mx-auto py-16">
       <div
-        className="rounded-card py-24 px-12 text-center overflow-hidden"
+        className={`rounded-card py-24 px-12 text-center overflow-hidden ${className}`}
         style={bgImage ? { backgroundImage: `url(${bgImage})`, backgroundSize: 'cover', backgroundPosition: 'center' } : {}}
       >
         {eyebrowText && (

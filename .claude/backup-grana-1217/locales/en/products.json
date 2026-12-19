@@ -1,0 +1,29 @@
+{
+  "home": {
+    "eyebrow": "My products",
+    "title": "Products I design and build.",
+    "content": "From problem to deploy, already live.",
+    "more": "See all products ⇢"
+  },
+  "page": {
+    "title": "Products",
+    "eyebrow": "My products",
+    "heading": "Products I design and build.",
+    "content": "From problem to deploy, already live."
+  },
+  "items": {
+    "grana": {
+      "tag": "App / Finance",
+      "title": "Money control without the dread.",
+      "description": "For people who never thought they were good with money. Log in seconds and see your month in one place.",
+      "badge": "Beta",
+      "cta": "See the case"
+    },
+    "proposta-rapida": {
+      "tag": "Product / SaaS",
+      "title": "A business proposal in minutes.",
+      "description": "Fill it in, preview it and download the PDF. No sign-up.",
+      "cta": "See the case"
+    }
+  }
+}

@@ -11,6 +11,7 @@ function NavLink({
 
   const variants = {
     default: `
+      nav-link
       text-[15px]
       leading-[1.5]
       font-medium
@@ -21,6 +22,10 @@ function NavLink({
     `,
 
     cta: `
+      nav-cta
+      inline-flex
+      items-center
+      gap-2
       text-[14px]
       rounded-btn
       bg-cosmic-blue

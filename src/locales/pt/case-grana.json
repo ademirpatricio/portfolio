@@ -1,0 +1,224 @@
+{
+  "hero": {
+    "title": "Grana: para quem acha que organizar o dinheiro é complicado demais",
+    "subtitle": "Projetei e construí o Grana, um controle financeiro para quem nunca conseguiu se organizar porque achava difícil. Funciona no navegador e no celular. Está em beta, é gratuito e estou desenvolvendo o app nativo.",
+    "imageAlt": "Celular com a tela inicial do Grana, com saldo e transações, ao lado do Cofre, o porquinho mascote de óculos, que segura um celular."
+  },
+  "meta": {
+    "role": "Produto, design e front-end",
+    "type": "Produto digital",
+    "year": "2026 (beta desde 01/12)",
+    "tags": [
+      "Produto digital",
+      "Finanças pessoais",
+      "Beta"
+    ]
+  },
+  "pain": {
+    "eyebrow": "01 · A dor",
+    "title": "O dinheiro some e ninguém sabe para onde",
+    "p1": "Muita gente não organiza o dinheiro porque acha que isso é coisa de especialista. Planilha no Excel cansa, tem um monte de termos difíceis e fórmulas que ninguém entende. Isso afasta e quebra a rotina de quem só quer se planejar. O fim do mês chega igual, o dinheiro sumiu e ninguém sabe para onde.",
+    "quote": "Não tinha noção de como eu gastava tanto dinheiro com besteira. Vai saindo um pouquinho aqui e outro pouquinho ali, quando vê, já estou lisa.",
+    "quoteAuthor": "Thayná Aguiar, usuária do Grana após começar a usar o sistema"
+  },
+  "audience": {
+    "eyebrow": "02 · Para quem",
+    "title": "Quem nunca se achou bom com dinheiro",
+    "p1": "Essas pessoas não querem investir nem montar um planejamento. Só querem entender para onde a grana foi. Gente que recebe um salário e termina o mês sem saber onde gastou. Autônomos e pequenos empreendedores que misturam o que entra e o que sai.",
+    "mockupsAlt": "Montagem com oito telas do Grana em celulares inclinados: dashboard com saldo, nova despesa, raio-x do mês, categorias, configurações, menu lateral e mês vazio.",
+    "personasTitle": "Duas pessoas que guiaram as decisões",
+    "frustrationLabel": "Dor",
+    "needsLabel": "Precisa de",
+    "personas": [
+      {
+        "name": "Ana Cláudia",
+        "profile": "29 anos · assistente administrativa · cerca de R$ 2.500 por mês",
+        "quote": "Para onde foi minha grana?",
+        "frustration": "Só percebe que gastou demais quando o saldo já está baixo. Já tentou controlar e largou.",
+        "needs": [
+          "Ver para onde o dinheiro vai, sem planilha",
+          "Anotar um gasto em poucos segundos",
+          "Entender o mês sem aprender termos novos"
+        ],
+        "imageAlt": "Retrato ilustrativo de Ana Cláudia, mulher de cabelo cacheado preso no alto, sorrindo, de blusa terracota, em frente a um notebook"
+      },
+      {
+        "name": "Fernando Souza",
+        "profile": "34 anos · autônomo · renda variável",
+        "quote": "Quero manter o ritmo.",
+        "frustration": "Mistura o que entra e o que sai. Quando a semana aperta, deixa de anotar.",
+        "needs": [
+          "Registrar entradas de várias fontes",
+          "Acompanhar despesas parceladas",
+          "Anotar rápido, até por voz, quando está ocupado"
+        ],
+        "imageAlt": "Retrato ilustrativo de Fernando Souza, homem de óculos e barba, sorrindo, de camisa verde e avental, em frente a um notebook"
+      }
+    ]
+  },
+  "heard": {
+    "items": [
+      {
+        "title": "Difícil manter o ritmo",
+        "text": "Começa animado mas perde o foco. O controle financeiro não chega à metade do mês.",
+        "imageAlt": "O Cofre, porquinho de óculos, com a mão no rosto e olhar cansado, ao lado de um calendário com poucos dias marcados"
+      },
+      {
+        "title": "Informação demais",
+        "text": "Muitos campos, gráficos e termos de banco. Quem não entende trava e desiste logo no início.",
+        "imageAlt": "O Cofre com a mão na cabeça e dúvida no rosto, cercado por planilhas, gráficos e papéis flutuando ao redor"
+      },
+      {
+        "title": "O dinheiro some",
+        "text": "Sem anotar todo dia de forma rápida e frequente, o mês acaba e ninguém lembra onde gastou.",
+        "imageAlt": "O Cofre coçando a cabeça enquanto olha uma carteira vazia, ao lado de uma calculadora, moedas e um recibo"
+      }
+    ]
+  },
+  "opportunity": {
+    "eyebrow": "03 · A oportunidade",
+    "title": "Mais simples que a desculpa",
+    "intro": "Se a barreira é achar complicado, o produto precisa ser mais simples que a desculpa. Fiquei com três ideias.",
+    "items": [
+      {
+        "title": "Anotar rápido",
+        "text": "Registrar leva segundos"
+      },
+      {
+        "title": "Um lugar só",
+        "text": "O mês inteiro numa tela"
+      },
+      {
+        "title": "Falar como gente",
+        "text": "Sem jargão, com humor leve"
+      }
+    ]
+  },
+  "outside": {
+    "eyebrow": "05 · O que ficou de fora",
+    "title": "Menos recursos, de propósito",
+    "p1": "Deixei de fora tudo o que é mais complexo de propósito. Quem trava por achar complicado não precisa de mais recursos, precisa de menos.",
+    "chips": [
+      "Conexão com banco",
+      "Inteligência artificial",
+      "Investimentos",
+      "App nativo"
+    ]
+  },
+  "process": {
+    "eyebrow": "08 · Processo",
+    "title": "Como o Grana foi feito",
+    "items": [
+      {
+        "title": "Feedbacks",
+        "text": "Converso com quem usa o Grana. O lançamento por WhatsApp e as despesas parceladas vieram de pedidos de usuários e estão no roadmap."
+      },
+      {
+        "title": "Fluxo e protótipo",
+        "text": "Fluxo principal do app em três passos e anotação com apenas quatro campos. Sistema vibecodado lançado e em beta teste."
+      },
+      {
+        "title": "Interface e código",
+        "text": "Marca, mascote e componentes no Figma. Front-end em React e TypeScript, com Supabase."
+      }
+    ]
+  },
+  "mascot": {
+    "imageAlt": "Cofre em várias poses e expressões: confiante, feliz, surpreso, pensativo, animado, usando o app, planejando, conquista e evolução",
+    "variationAlts": [
+      "Marca Grana colorida em fundo claro",
+      "Marca Grana branca em fundo marrom",
+      "Marca Grana marrom em fundo laranja"
+    ]
+  },
+  "decisions": {
+    "eyebrow": "04 · Três decisões",
+    "title": "O que decidi e por quê",
+    "items": [
+      {
+        "title": "1. Anotar em quatro campos",
+        "text": "Registrar um gasto precisa ser mais rápido que esquecer dele. Por isso o formulário tem valor, categoria, data e descrição. Só isso. Receita e despesa trocam na mesma janela, cada uma com a sua cor, para ninguém anotar uma coisa pela outra.",
+        "imageAlt": "Mão segurando um celular com a janela Nova transação do Grana: abas Nova receita e Nova despesa, campos de valor, categoria, data e descrição, e o botão Salvar",
+        "caption": "Celular: janela Nova transação"
+      },
+      {
+        "title": "2. O Raio-x do mês responde uma pergunta",
+        "text": "Temi que ninguém abrisse algo chamado relatório. A tela se chama Raio-x do mês e começa com a pergunta que importa: onde foi parar a sua grana este mês. Um gráfico, as categorias em ordem e, em cada uma, as transações que a formam.",
+        "imageAlt": "Mulher olhando o celular com a tela Raio-x do mês do Grana: gráfico de rosca com as despesas de dezembro e a lista de categorias com valores e porcentagens",
+        "caption": "Celular: Raio-x do mês"
+      },
+      {
+        "title": "3. Linguagem de gente",
+        "text": "Finanças parecem sérias demais. Então o Grana fala como uma pessoa. \"Entenda sua grana sem susto\" na porta de entrada. O Cofre, um porquinho de óculos, como guia. Telas vazias e mensagens de erro com tom de conversa. Até as ações de risco seguem essa linha: para zerar as transações ou excluir a conta, a pessoa digita uma palavra, ZERAR ou EXCLUIR, em vez de levar um susto.",
+        "imageAlt": "Tablet sobre a mesa com a tela de Configurações do Grana: campos para digitar ZERAR e EXCLUIR antes de liberar os botões de apagar movimentações e excluir a conta",
+        "caption": "Tablet: confirmação ZERAR e EXCLUIR"
+      }
+    ]
+  },
+  "usage": {
+    "eyebrow": "06 · O que aconteceu no uso",
+    "title": "Ela viu para onde ia o dinheiro",
+    "imageAlt": "Um homem e uma mulher sorrindo enquanto olham juntos a tela de um notebook, em uma mesa de café com lâmpadas penduradas e uma parede de folhagem ao fundo",
+    "quote": "Minha esposa começou a usar o Grana. Em duas semanas, ela me disse que não sabia como gastava tanto dinheiro com besteira.",
+    "quoteNote": "Thayná é minha esposa, e comecei a desenvolver o Grana para mostrar a ela como se planejar melhor com o próprio dinheiro.",
+    "number": "12",
+    "numberLabel": "pessoas organizam o mês com o",
+    "requestTitle": "Solicitações de usuários",
+    "requestItems": [
+      "Lançamento de despesas parceladas",
+      "Lançamento por comando de voz",
+      "Sincronizar com o WhatsApp"
+    ],
+    "numberLabelStrong": "Grana"
+  },
+  "next": {
+    "eyebrow": "07 · O que vem agora",
+    "title": "Anotar ainda mais fácil",
+    "intro": "Os recursos mais complexos estão no roadmap, mas só entram depois que o uso básico estiver validado. Mais à frente, um assistente dentro do app para ajudar cada pessoa a entender os próprios gastos.",
+    "steps": [
+      {
+        "when": "Agora",
+        "text": "Despesas parceladas"
+      },
+      {
+        "when": "Depois",
+        "text": "Anotar por voz"
+      },
+      {
+        "when": "Depois",
+        "text": "Sincronizar com o WhatsApp"
+      },
+      {
+        "when": "Mais à frente",
+        "text": "Assistente dentro do app"
+      }
+    ]
+  },
+  "inside": {
+    "eyebrow": "09 · Veja por dentro",
+    "title": "Os bastidores do Grana",
+    "items": [
+      {
+        "title": "Figma",
+        "text": "Telas e Componentes"
+      },
+      {
+        "title": "GitHub",
+        "text": "Como foi construído"
+      },
+      {
+        "title": "Instagram",
+        "text": "@grana.malabares"
+      },
+      {
+        "title": "Behance",
+        "text": "Acompanhe aqui"
+      },
+      {
+        "title": "Grana",
+        "text": "Abra e teste"
+      }
+    ],
+    "imageAlt": "Tablet mostrando a página inicial do Grana, com o título \"Entenda sua grana sem susto\", os botões de criar conta e o Cofre, o porquinho mascote, segurando um celular."
+  }
+}

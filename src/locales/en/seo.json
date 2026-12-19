@@ -26,6 +26,10 @@
       "title": "Products | Ademir Patrício",
       "description": "Grana and Proposta Rápida: digital products I design and build, from problem to deploy."
     },
+    "/produtos/grana": {
+      "title": "Grana case | Ademir Patrício",
+      "description": "A personal finance app for people who find money management too complicated. See the problem, the product decisions and the screens behind Grana."
+    },
     "/projetos": {
       "title": "Projects | Ademir Patrício",
       "description": "Real digital product, design system and front-end projects. From problem to deploy."

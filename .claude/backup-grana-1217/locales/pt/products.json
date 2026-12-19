@@ -1,0 +1,29 @@
+{
+  "home": {
+    "eyebrow": "Meus produtos",
+    "title": "Produtos que eu desenho e construo.",
+    "content": "Do problema ao deploy, já no ar.",
+    "more": "Ver todos os produtos ⇢"
+  },
+  "page": {
+    "title": "Produtos",
+    "eyebrow": "Meus produtos",
+    "heading": "Produtos que eu desenho e construo.",
+    "content": "Do problema ao deploy, já no ar."
+  },
+  "items": {
+    "grana": {
+      "tag": "App / Finanças",
+      "title": "Controle financeiro sem susto.",
+      "description": "Para quem nunca se achou bom com dinheiro. Registre em segundos e veja o mês num só lugar.",
+      "badge": "Beta",
+      "cta": "Ver o case"
+    },
+    "proposta-rapida": {
+      "tag": "Produto / SaaS",
+      "title": "Proposta comercial em minutos.",
+      "description": "Preencha, veja o preview e baixe o PDF. Sem cadastro.",
+      "cta": "Ver o case"
+    }
+  }
+}

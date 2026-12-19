@@ -12,8 +12,8 @@ export const products = [
   {
     image: granaImg,
     id: 'grana',
-    link: 'https://grana.malabares.com.br/',
-    external: true,
+    link: '/produtos/grana',
+    external: false,
     badge: true,
   },
   {

@@ -26,6 +26,10 @@
       "title": "Produtos | Ademir Patrício",
       "description": "Grana e Proposta Rápida: produtos digitais que desenho e construo, do problema ao deploy."
     },
+    "/produtos/grana": {
+      "title": "Case Grana | Ademir Patrício",
+      "description": "Controle financeiro para quem acha que organizar o dinheiro é complicado demais. Veja o problema, as decisões de produto e as telas do Grana."
+    },
     "/projetos": {
       "title": "Projetos | Ademir Patrício",
       "description": "Projetos reais de produto digital, design system e front-end. Do problema ao deploy."
