@@ -1,5 +1,5 @@
 import { useEffect } from 'react'
-import { Routes, Route } from 'react-router-dom'
+import { Routes, Route, Navigate } from 'react-router-dom'
 import Lenis from 'lenis'
 import { setLenis } from './utils/lenisInstance'
 
@@ -18,8 +18,8 @@ import Projects from './pages/Projects'
 import NotFound from './pages/NotFound'
 
 import Grana from './pages/products/Grana'
+import PropostaRapida from './pages/products/PropostaRapida'
 import ThaynaAguiar from './pages/projects/ThaynaAguiar'
-import PropostaRapida from './pages/projects/PropostaRapida'
 import Mowcar from './pages/projects/Mowcar'
 import DesignSystem from './pages/projects/DesignSystem'
 
@@ -31,9 +31,9 @@ const pages = {
   '/o-que-faco': Services,
   '/produtos': Products,
   '/produtos/grana': Grana,
+  '/produtos/proposta-rapida': PropostaRapida,
   '/projetos': Projects,
   '/projetos/thayna-aguiar': ThaynaAguiar,
-  '/projetos/proposta-rapida': PropostaRapida,
   '/projetos/mowcar': Mowcar,
   '/projetos/design-system': DesignSystem,
 }
@@ -71,6 +71,9 @@ function App() {
           <Route key={en} path={en} element={<Page />} />,
         ]
       })}
+      {/* O case da Proposta Rápida mudou de Projetos para Produtos. Links antigos seguem para o novo. */}
+      <Route path="/projetos/proposta-rapida" element={<Navigate to="/produtos/proposta-rapida" replace />} />
+      <Route path="/en/projects/proposta-rapida" element={<Navigate to="/en/products/proposta-rapida" replace />} />
       <Route path="*" element={<NotFound />} />
     </Routes>
     

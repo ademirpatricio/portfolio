@@ -19,7 +19,7 @@ export const products = [
   {
     image: propostarapidaImg,
     id: 'proposta-rapida',
-    link: '/projetos/proposta-rapida',
+    link: '/produtos/proposta-rapida',
     external: false,
     badge: false,
   },

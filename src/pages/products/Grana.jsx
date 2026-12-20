@@ -51,7 +51,7 @@ const insideLinks = [
   'https://www.figma.com/design/sSJZUFjRODKgxwtg10ABWG/Telas?node-id=66-235&t=uAe1vaqMO7oW5SpH-1', // Figma
   'https://github.com/ademirpatricio/gestor-financeiro', // GitHub
   'https://www.instagram.com/grana.malabares/', // Instagram
-  '#',                                          // Behance (ainda não existe, fica desativado)
+  'https://www.behance.net/gallery/260228619/Grana-app-para-controle-de-finacas-pessoais-sem-susto', // Behance
   project.liveUrl,                              // Grana
 ]
 

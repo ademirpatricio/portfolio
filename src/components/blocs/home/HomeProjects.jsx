@@ -40,7 +40,7 @@ function HomeProjects() {
         >
           {projects.map((project) => {
             const className =
-              'block overflow-hidden rounded-card bg-spacy-navy text-white'
+              'group block overflow-hidden rounded-card bg-spacy-navy text-white'
 
             return project.external ? (
               <motion.a
@@ -50,8 +50,6 @@ function HomeProjects() {
                 rel="noopener noreferrer"
                 className={className}
                 variants={cardVariants}
-                whileHover={{ y: -6 }}
-                transition={{ duration: 0.2 }}
               >
                 <ProjectCard {...project} />
               </motion.a>
@@ -59,8 +57,6 @@ function HomeProjects() {
               <motion.div
                 key={project.title}
                 variants={cardVariants}
-                whileHover={{ y: -6 }}
-                transition={{ duration: 0.2 }}
               >
                 <Link to={lp(project.link)} className={className}>
                   <ProjectCard {...project} />

@@ -10,9 +10,9 @@ export const routes = [
   { pt: '/o-que-faco',                en: '/en/services' },
   { pt: '/produtos',                  en: '/en/products' },
   { pt: '/produtos/grana',            en: '/en/products/grana' },
+  { pt: '/produtos/proposta-rapida',  en: '/en/products/proposta-rapida' },
   { pt: '/projetos',                  en: '/en/projects' },
   { pt: '/projetos/thayna-aguiar',    en: '/en/projects/thayna-aguiar' },
-  { pt: '/projetos/proposta-rapida',  en: '/en/projects/proposta-rapida' },
   { pt: '/projetos/mowcar',           en: '/en/projects/mowcar' },
   { pt: '/projetos/design-system',    en: '/en/projects/design-system' },
 ]

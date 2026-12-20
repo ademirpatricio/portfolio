@@ -1,4 +1,3 @@
-import propostarapidaImg   from '../assets/projects/proposta-rapida/thumbnail.jpg'
 import malabaresweddingImg  from '../assets/projects/malabares-wedding/thumbnail.jpg'
 import thaynaguiarImg       from '../assets/projects/thayna-aguiar/thumbnail.jpg'
 import malabaresImg         from '../assets/projects/malabares/thumbnail.jpg'
@@ -15,14 +14,6 @@ import thaynaeademirImg     from '../assets/projects/thayna-e-ademir/thumbnail.j
 // featured: false → apenas na página /projetos
 
 export const projects = [
-  {
-    image: propostarapidaImg,
-    id: 'proposta-rapida',
-    title: 'Proposta Rápida',
-    link: '/projetos/proposta-rapida',
-    external: false,
-    featured: true,
-  },
   {
     image: mowcarImg,
     id: 'mowcar',

@@ -4,11 +4,11 @@ import { motion } from 'framer-motion'
 import { useLocalizedPath } from '../../hooks/useLang'
 import { cardVariants } from '../../utils/motion'
 
-function ProductCard({ image, tag, title, description, cta, badge, link, external }) {
+function ProductCard({ image, tag, title, description, badge, link, external }) {
   const lp = useLocalizedPath()
 
   const className =
-    'group block h-full overflow-hidden rounded-card border border-white/5 bg-spacy-navy text-white'
+    'group flex h-full flex-col overflow-hidden rounded-card border border-white/5 bg-spacy-navy text-white'
 
   const content = (
     <>
@@ -16,11 +16,11 @@ function ProductCard({ image, tag, title, description, cta, badge, link, externa
         <img
           src={image}
           alt={title}
-          className="h-full w-full object-cover object-center transition duration-500 group-hover:scale-105"
+          className="h-full w-full object-cover object-center transition-opacity duration-300 group-hover:opacity-90"
         />
       </div>
 
-      <div className="flex flex-col gap-6 px-8 pb-8 pt-8 md:px-10 md:pb-10 md:pt-10">
+      <div className="flex flex-1 flex-col gap-6 bg-spacy-navy px-8 pb-8 pt-8 transition-colors duration-300 group-hover:bg-[color-mix(in_srgb,#0B0F38_92%,white)] md:px-10 md:pb-10 md:pt-10">
         <div>
           <div className="mb-4 flex items-center justify-between gap-4">
             <p className="text-label font-medium uppercase text-orbit-cyan">{tag}</p>
@@ -33,20 +33,12 @@ function ProductCard({ image, tag, title, description, cta, badge, link, externa
           <h3 className="mb-3 text-h4 font-bold">{title}</h3>
           <p className="text-small text-stellar-white">{description}</p>
         </div>
-
-        <span className="text-small font-medium uppercase text-orbit-cyan transition group-hover:translate-x-1">
-          {cta} ⇢
-        </span>
       </div>
     </>
   )
 
   return (
-    <motion.div
-      variants={cardVariants}
-      whileHover={{ y: -6 }}
-      transition={{ duration: 0.2 }}
-    >
+    <motion.div className="h-full" variants={cardVariants}>
       {external ? (
         <a href={link} target="_blank" rel="noopener noreferrer" className={className}>
           {content}
